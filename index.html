@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://shani1998.github.io/static/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="An outbound tunnel connecting cloud and AI services to a private network. Shani Pathak, Senior Software Engineer.">
+  <meta property="og:image:alt" content="The secure path between AI, cloud and private networks. Shani Pathak, Senior Software Engineer.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shani Pathak | Senior Software Engineer">
   <meta name="twitter:description" content="I build the secure path between AI, cloud and private enterprise networks.">
@@ -100,6 +100,7 @@
             <p class="who-text"><strong>Shani Pathak</strong><span>Senior Software Engineer · Bengaluru</span></p>
           </div>
           <h1 id="hero-title">I build the <em>secure path</em> between AI, cloud and private networks.</h1>
+          <p class="role">Senior Software Engineer working across distributed systems, cloud infrastructure, networking and AI.</p>
           <p class="lede">Cloud services and AI agents can't just call into a company's own network, and they shouldn't have to. At UiPath I built the client for Relay: the connection starts from the inside, so nothing is opened to the internet, and agents can still reach private databases, SAP, MCP servers and self-hosted models.</p>
           <p class="cta">
             <a class="btn btn-primary" href="#work">See selected work</a>
@@ -107,119 +108,34 @@
           </p>
         </div>
 
-        <figure class="hero-art">
-          <svg viewBox="0 0 560 622" role="img" aria-labelledby="art-title art-desc" class="tunnel-art">
-            <title id="art-title">An outbound tunnel from a private network to the cloud</title>
-            <desc id="art-desc">Cloud services, AI agents and AI services sit at the top. A firewall in the middle blocks inbound connections. A Relay client inside the private network opens a tunnel outward through the firewall, over WebSocket on port 443. Requests and replies travel both ways through it to databases, SAP, an MCP server and a self-hosted LLM.</desc>
-
-            <!-- Zones -->
-            <rect x="8" y="8" width="544" height="228" rx="18" class="z-cloud"/>
-            <text x="28" y="36" class="zone-label">CLOUD</text>
-            <rect x="8" y="288" width="544" height="326" rx="18" class="z-private"/>
-            <text x="28" y="314" class="zone-label zone-label-private">PRIVATE NETWORK</text>
-
-            <!-- Cloud chips -->
-            <rect x="28" y="52" width="160" height="44" rx="10" class="chip"/>
-            <text x="108" y="80" class="t-chip">Automation</text>
-            <rect x="200" y="52" width="160" height="44" rx="10" class="chip chip-hot"/>
-            <text x="280" y="80" class="t-chip">AI agents</text>
-            <rect x="372" y="52" width="160" height="44" rx="10" class="chip"/>
-            <text x="452" y="80" class="t-chip">AI services</text>
-
-            <!-- Chips to Relay -->
-            <path d="M108 96 V116 C108 140 240 120 240 150" class="wire"/>
-            <path d="M280 96 V150" class="wire wire-hot"/>
-            <path d="M452 96 V116 C452 140 320 120 320 150" class="wire"/>
-
-            <!-- Blocked direct inbound -->
-            <path d="M52 96 V212" class="blocked"/>
-            <path d="M46 218 L58 230 M58 218 L46 230" class="blocked-x"/>
-            <path d="M508 96 V212" class="blocked"/>
-            <path d="M502 218 L514 230 M514 218 L502 230" class="blocked-x"/>
-
-            <!-- Relay hub -->
-            <rect x="200" y="150" width="160" height="44" rx="10" class="hub"/>
-            <text x="280" y="178" class="t-hub">Relay</text>
-
-            <!-- Firewall -->
-            <rect x="8" y="244" width="246" height="36" rx="6" class="wall"/>
-            <rect x="306" y="244" width="246" height="36" rx="6" class="wall"/>
-            <text x="24" y="268" class="t-wall">FIREWALL</text>
-            <text x="536" y="268" class="t-wall" text-anchor="end">NO INBOUND PORTS</text>
-
-            <!-- Tunnel -->
-            <rect x="260" y="194" width="40" height="140" class="tube"/>
-            <path d="M272 200 V328" class="lane"/>
-            <path d="M288 200 V328" class="lane"/>
-            <g class="packets" aria-hidden="true">
-              <rect class="pkt pkt-down p1" x="267" y="200" width="10" height="6" rx="1.5"/>
-              <rect class="pkt pkt-down p2" x="267" y="200" width="10" height="6" rx="1.5"/>
-              <rect class="pkt pkt-down p3" x="267" y="200" width="10" height="6" rx="1.5"/>
-              <rect class="pkt pkt-up u1" x="283" y="322" width="10" height="6" rx="1.5"/>
-              <rect class="pkt pkt-up u2" x="283" y="322" width="10" height="6" rx="1.5"/>
-              <rect class="pkt pkt-up u3" x="283" y="322" width="10" height="6" rx="1.5"/>
-            </g>
-            <text x="318" y="212" class="t-note t-strong">Outbound only</text>
-            <text x="318" y="230" class="t-note">wss · port 443</text>
-            <text x="318" y="318" class="t-note">Both ways</text>
-
-            <!-- Relay client -->
-            <rect x="180" y="334" width="200" height="44" rx="10" class="client"/>
-            <text x="280" y="362" class="t-client">Relay client</text>
-            <text x="156" y="361" class="t-note" text-anchor="end">Dials out</text>
-            <path d="M162 356 H176 M171 351 L176 356 L171 361" class="dial"/>
-
-            <!-- Wires to resources -->
-            <path d="M280 378 V400" class="wire"/>
-            <path d="M82 400 H478" class="wire"/>
-            <path d="M82 400 V428" class="wire"/>
-            <path d="M214 400 V428" class="wire"/>
-            <path d="M346 400 V428" class="wire wire-hot"/>
-            <path d="M478 400 V428" class="wire"/>
-
-            <!-- Resources -->
-            <g class="res">
-              <rect x="22" y="428" width="120" height="108" rx="10" class="box"/>
-              <g class="ico" transform="translate(82 458)">
-                <ellipse cx="0" cy="-14" rx="16" ry="6"/><path d="M-16 -14 V14 A16 6 0 0 0 16 14 V-14"/><path d="M-16 0 A16 6 0 0 0 16 0"/>
-              </g>
-              <text x="82" y="508" class="t-res">Databases</text>
-            </g>
-            <g class="res">
-              <rect x="154" y="428" width="120" height="108" rx="10" class="box"/>
-              <g class="ico" transform="translate(214 458)">
-                <rect x="-18" y="-16" width="36" height="9" rx="2"/><rect x="-18" y="-3" width="24" height="9" rx="2"/><rect x="-18" y="10" width="31" height="9" rx="2"/>
-              </g>
-              <text x="214" y="508" class="t-res">SAP</text>
-            </g>
-            <g class="res">
-              <rect x="286" y="428" width="120" height="108" rx="10" class="box box-hot"/>
-              <g class="ico ico-hot" transform="translate(346 458)">
-                <rect x="-19" y="-18" width="38" height="16" rx="3"/><rect x="-19" y="2" width="38" height="16" rx="3"/>
-                <circle cx="-11" cy="-10" r="1.8" class="dotfill"/><circle cx="-11" cy="10" r="1.8" class="dotfill"/>
-              </g>
-              <text x="346" y="508" class="t-res">MCP server</text>
-            </g>
-            <g class="res">
-              <rect x="418" y="428" width="120" height="108" rx="10" class="box"/>
-              <g class="ico" transform="translate(478 458)">
-                <path d="M0 -15 L-15 12 M0 -15 L15 12 M-15 12 H15 M0 -15 V12 M-15 12 L0 12"/>
-                <circle cx="0" cy="-15" r="4.5" class="nodefill"/><circle cx="-15" cy="12" r="4.5" class="nodefill"/><circle cx="15" cy="12" r="4.5" class="nodefill"/><circle cx="0" cy="12" r="4.5" class="nodefill"/>
-              </g>
-              <text x="478" y="502" class="t-res">Self-hosted</text>
-              <text x="478" y="522" class="t-res">LLM</text>
-            </g>
-
-            <text x="280" y="580" class="t-foot">Nothing here faces the internet</text>
+        <div class="hero-art">
+          <svg class="hero-rings" viewBox="0 0 520 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <circle cx="430" cy="90" r="40" class="ring"/>
+            <circle cx="430" cy="90" r="74" class="ring"/>
+            <circle cx="430" cy="90" r="108" class="ring"/>
+            <circle cx="430" cy="90" r="142" class="ring"/>
+            <circle cx="430" cy="90" r="176" class="ring ring-hot"/>
+            <circle cx="430" cy="90" r="210" class="ring"/>
+            <circle cx="430" cy="90" r="244" class="ring"/>
+            <circle cx="430" cy="90" r="278" class="ring"/>
+            <circle cx="430" cy="90" r="312" class="ring"/>
+            <circle cx="430" cy="90" r="346" class="ring"/>
+            <circle cx="430" cy="90" r="380" class="ring"/>
+            <circle cx="40" cy="560" r="30" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="64" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="98" class="ring ring-in ring-hot"/>
+            <circle cx="40" cy="560" r="132" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="166" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="200" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="234" class="ring ring-in"/>
+            <circle cx="40" cy="560" r="268" class="ring ring-in"/>
           </svg>
-          <figcaption>
-            <ol class="steps">
-              <li>The Relay client inside the network dials out over WebSocket on port 443.</li>
-              <li>Requests from cloud services and AI agents come back down that same connection.</li>
-              <li>They reach databases, SAP, MCP servers and self-hosted models. No inbound port is opened.</li>
-            </ol>
-          </figcaption>
-        </figure>
+          <ul class="focus">
+            <li><a href="#what-i-do"><span>01</span>Secure access</a></li>
+            <li><a href="#what-i-do"><span>02</span>Kubernetes platforms</a></li>
+            <li><a href="#what-i-do"><span>03</span><em>AI infrastructure</em></a></li>
+          </ul>
+        </div>
       </div>
 
       <div class="wrap">
@@ -243,7 +159,7 @@
           <article class="do reveal">
             <p class="idx">01</p>
             <h3>Secure access for AI and cloud</h3>
-            <p>Outbound-only tunnels so cloud automation and AI agents can reach private data, MCP servers and self-hosted models, without a VPN or open inbound ports. Hardened supply chain: minimal base images, signed containers, CI scanning.</p>
+            <p>Outbound-only tunnels so cloud automation and AI agents can reach private data, MCP servers and self-hosted models, without a VPN or open inbound ports.</p>
             <a class="more" href="#relay">The Relay client</a>
           </article>
           <article class="do reveal">
@@ -287,6 +203,7 @@
               <p class="when">Apr – Jun 2019</p>
               <h3>Blockchain Developer Intern</h3>
               <p class="org">Tata Consultancy Services · Trivandrum</p>
+              <p>Ethereum smart contracts in Solidity, with a Node.js and Angular app.</p>
             </div>
           </li>
           <li class="hop reveal">
@@ -350,8 +267,8 @@
 
         <article class="case case-lead reveal" id="relay" aria-labelledby="relay-title">
           <div class="case-main">
-            <p class="tag">UiPath · 2026</p>
-            <h3 id="relay-title">UiPath Relay</h3>
+            <p class="tag">UiPath Relay · 2026</p>
+            <h3 id="relay-title">Secure connectivity for enterprise automation</h3>
             <p class="case-lede">Cloud automation and AI services reach on-premises systems without a VPN or inbound firewall ports. I built the client, and helped take Relay to general availability with the team.</p>
             <p class="links">
               <a href="https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/using-relay" target="_blank" rel="noopener">Relay documentation</a>
@@ -359,11 +276,10 @@
             </p>
           </div>
           <ul class="case-points">
-            <li><strong>Tunnel.</strong> Opened from the inside over secure WebSocket on port 443.</li>
-            <li><strong>AI.</strong> Agents reach private MCP servers and self-hosted LLM endpoints through it.</li>
-            <li><strong>Data.</strong> Client-side support for private SAP, SQL Server, PostgreSQL, Snowflake and Databricks, built with a partner team.</li>
-            <li><strong>Runs on</strong> Linux, Windows and in containers.</li>
-            <li><strong>Supply chain.</strong> Minimal base images, signed containers, vulnerability scanning in CI.</li>
+            <li><strong>The problem.</strong> Automation and AI agents need systems that sit inside private networks, and companies don't want to open those networks to the internet.</li>
+            <li><strong>What I built.</strong> The Relay client, in Go, from the ground up. It runs on Linux, Windows and in containers.</li>
+            <li><strong>What it opens up.</strong> AI agents reach private MCP servers and self-hosted LLMs. Automations reach private SAP, SQL Server, PostgreSQL, Snowflake and Databricks.</li>
+            <li><strong>Where it is now.</strong> Generally available to UiPath customers.</li>
           </ul>
         </article>
 
@@ -387,13 +303,27 @@
       </div>
     </section>
 
+    <!-- EARLIER WORK -->
+    <section class="section earlier" id="earlier" aria-labelledby="earlier-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Earlier work</p>
+          <h2 id="earlier-title">Where the AI interest started</h2>
+        </header>
+        <dl class="skills reveal">
+          <div><dt>Cancer detection</dt><dd>Classified gene mutations from genomic and clinical data to support diagnosis. A Kaggle project in Python and scikit-learn.</dd></div>
+          <div><dt>Apparel recommender</dt><dd>Recommended clothing from Amazon product data. Built in Python with NumPy and scikit-learn.</dd></div>
+        </dl>
+      </div>
+    </section>
+
     <!-- OPEN SOURCE -->
     <section class="section section-alt" id="open-source" aria-labelledby="oss-title">
       <div class="wrap oss-grid">
         <header class="sec-head reveal">
           <p class="kicker">Open source</p>
           <h2 id="oss-title">Merged upstream</h2>
-          <p>FRP is a reverse proxy for reaching services behind NAT and firewalls, so the work lines up with tunnelling. CloudQuery is where the cloud networking side shows up.</p>
+          <p>Fixes and features I've contributed to projects other engineers rely on, in networking, authentication and cloud inventory.</p>
         </header>
         <ul class="oss reveal">
           <li><span class="proj">FRP <small>110k+ stars</small></span><a href="https://github.com/fatedier/frp/pull/5175" target="_blank" rel="noopener">OIDC token caching</a><span class="state">Merged</span></li>
@@ -418,7 +348,7 @@
           <div><dt>Cloud and networking</dt><dd>AWS, Azure, GCP, VPC and IPAM, DNS and DHCP, tunnelling</dd></div>
           <div><dt>Messaging and observability</dt><dd>Kafka, Pulsar, Dapr, Prometheus, Grafana, Loki</dd></div>
           <div><dt>Private data access</dt><dd>SAP, SQL Server, PostgreSQL, Snowflake, Databricks, self-hosted LLMs</dd></div>
-          <div><dt>Supply chain</dt><dd>Minimal base images, signed containers, CI vulnerability scanning</dd></div>
+          <div><dt>Supply chain security</dt><dd>Container hardening, image signing, vulnerability scanning</dd></div>
         </dl>
       </div>
     </section>
@@ -442,8 +372,9 @@
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <p>Shani Pathak · Bengaluru, India</p>
+      <p>&copy; 2026 Shani Pathak. Built with curiosity.</p>
       <p>Off the clock: cricket, badminton, gym.</p>
+      <p>Views here are my own, not those of my employer.</p>
     </div>
   </footer>
 
