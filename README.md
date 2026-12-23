@@ -1,6 +1,6 @@
 # Portfolio Website
 
-Personal portfolio site built with Go and static HTML/CSS.
+Personal portfolio site: one static HTML page with plain CSS and a little vanilla JS (no framework, no build step). It is served by GitHub Pages from the repo root. `main.go` is a legacy local server and is not needed for the site.
 
 ## Running Locally
 
@@ -29,20 +29,15 @@ go build -o server main.go
 ## Project Structure
 
 ```
-├── main.go           # Go server (serves static files + email endpoint)
-├── index.html        # Main portfolio page
-├── static/           # CSS, JS, images, fonts
-└── templates/        # Additional pages (cloud, ml, webdev)
+├── main.go           # Legacy Go server (serves static files + email endpoint)
+├── index.html        # The portfolio page
+├── static/           # css/site.css, js/site.js, images
+└── templates/        # Redirect stubs (cloud, ml, webdev) to sections of index.html
 ```
 
-## Contact Form
+## Contact
 
-The contact form sends emails via Gmail SMTP. Set these environment variables:
-
-```bash
-SENDER_EMAIL=your-email@gmail.com
-SENDER_PASSWORD=your-app-password
-```
+The page has no contact form (static hosting cannot run one). It links to email, LinkedIn and GitHub. The email endpoint in `main.go` is legacy and unused by the page.
 
 ## License
 

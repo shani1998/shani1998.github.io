@@ -1,486 +1,452 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-   <meta charset="utf-8">
-   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-   <title>Shani Pathak - Portfolio Webpage</title>
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <meta name="description" content="Portfolio webpage of Shani Pathak" />
-   <meta name="keywords" content="portfolio,website,personal website,github,projects,computer science and engineering" />
-   <meta name="author" content="Shani Pathak" />
-   <!-- Open Graph / Facebook -->
-   <meta property="og:type" content="website">
-   <meta property="og:url" content="https://shani1998.github.io/">
-   <meta property="og:title" content="Shani Pathak - Cloud Native Engineer">
-   <meta property="og:description" content="Portfolio of Shani Pathak. Senior Software Engineer specializing in Go, Kubernetes, and Cloud Platforms.">
-   <meta property="og:image" content="https://shani1998.github.io/static/images/skp.jpeg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shani Pathak | Senior Software Engineer: secure access for AI and cloud</title>
+  <meta name="description" content="Shani Pathak, senior software engineer in Bengaluru. I build the secure path between AI, cloud and private enterprise networks, in Go and Kubernetes.">
+  <link rel="canonical" href="https://shani1998.github.io/">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1210" media="(prefers-color-scheme: dark)">
 
-   <!-- Twitter -->
-   <meta property="twitter:card" content="summary_large_image">
-   <meta property="twitter:url" content="https://shani1998.github.io/">
-   <meta property="twitter:title" content="Shani Pathak - Cloud Native Engineer">
-   <meta property="twitter:description" content="Portfolio of Shani Pathak. Senior Software Engineer specializing in Go, Kubernetes, and Cloud Platforms.">
-   <meta property="twitter:image" content="https://shani1998.github.io/static/images/skp.jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shani Pathak">
+  <meta property="og:title" content="Shani Pathak | Senior Software Engineer">
+  <meta property="og:description" content="I build the secure path between AI, cloud and private enterprise networks. Go, Kubernetes, multi-cloud networking.">
+  <meta property="og:url" content="https://shani1998.github.io/">
+  <meta property="og:image" content="https://shani1998.github.io/static/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An outbound tunnel connecting cloud and AI services to a private network. Shani Pathak, Senior Software Engineer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shani Pathak | Senior Software Engineer">
+  <meta name="twitter:description" content="I build the secure path between AI, cloud and private enterprise networks.">
+  <meta name="twitter:image" content="https://shani1998.github.io/static/images/og.png">
 
-   <!--Social Media icons-->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
 
-   <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-   <link rel="icon" type="image/png" href="static/images/logo.png">
-   <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-   <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-   <link href="https://fonts.googleapis.com/css?family=Montserrat|Open+Sans|Raleway&display=swap" rel="stylesheet">
-   <!-- Animate.css -->
-   <link rel="stylesheet" href="static/css/animate.css">
-   <!-- Bootstrap  -->
-   <link rel="stylesheet" href="static/css/bootstrap.css">
-   <!-- Flexslider  -->
-   <link rel="stylesheet" href="static/css/flexslider.css">
-   <!-- Flaticons  -->
-   <link rel="stylesheet" href="static/fonts/flaticon/font/flaticon.css">
-   <!-- Theme style  -->
-   <link rel="stylesheet" href="static/css/style.css">
-   <!-- Modernizr JS -->
-   <script src="static/js/modernizr-2.6.2.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="static/css/site.css">
 
+  <script>
+    /* Set the theme before first paint so there is no flash. Without JS the CSS follows prefers-color-scheme. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shani Pathak",
+    "jobTitle": "Senior Software Engineer",
+    "url": "https://shani1998.github.io/",
+    "image": "https://shani1998.github.io/static/images/portrait.jpg",
+    "description": "Senior software engineer building secure connectivity between AI, cloud and private enterprise networks.",
+    "worksFor": { "@type": "Organization", "name": "UiPath" },
+    "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" } },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Cochin University of Science and Technology" },
+    "knowsAbout": ["Go", "Kubernetes", "Kubernetes operators", "Secure tunnelling", "Multi-cloud networking", "Event-driven systems", "Model Context Protocol"],
+    "sameAs": ["https://github.com/shani1998", "https://www.linkedin.com/in/shani-pathak-1b01b6127/"]
+  }
+  </script>
+</head>
 <body>
-<div id="colorlib-page">
-   <div class="container-wrap">
-      <a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
+  <a class="skip" href="#main">Skip to content</a>
 
-      <!----Side bar--->
-      <aside id="colorlib-aside" role="complementary" class="border js-fullheight" style="background-color:#2C3E50;padding:20px;">
-         <div class="text-center">
-            <div class="author-img" style="background-image: url(static/images/skp.jpeg);"></div>
-            <h1 id="colorlib-logo"><a href="https://github.com/shani1998" style="color:antiquewhite">Shani Pathak</a></h1>
-            <p><strong style="color: azure;">Senior Software Engineer at Infoblox</strong></p>
-            <p style="color:#d9edf7;margin-bottom:10px;">Golang • Microservices • K8s • Cloud-Native • IPAM • Multi-Cloud • Agentic AI</p>
-         </div>
-         <nav id="colorlib-main-menu" role="navigation" class="navbar">
-            <div id="navbar" class="collapse">
-               <ul>
-                  <li><a href="#" data-nav-section="about" style ="color: #ccc;"><i class="fa fa-home"></i> About</a></li>
-                  <li><a href="#" data-nav-section="skills" style ="color: #ccc;"><i class="fa fa-code"></i> Skills</a></li>
-                  <li><a href="#" data-nav-section="experience" style ="color: #ccc;"><i class="fa fa-briefcase"></i> Work Experience</a></li>
-                  <li><a href="#" data-nav-section="education" style ="color: #ccc;"><i class="fa fa-graduation-cap"></i> Education</a></li>
-                  <li><a href="#" data-nav-section="achievements" style ="color: #ccc;"><i class="fa fa-trophy"></i> Achievements</a></li>
-                  <li><a href="#" data-nav-section="contact" style ="color: #ccc;"><i class="fa fa-envelope"></i> Contact</a></li>
-               </ul>
-            </div>
-            <div style="text-align: center; margin-top: 20px;">
-                <a href="https://www.linkedin.com/in/cloudnativeengineer1/" style="color: #ccc; margin: 0 10px; font-size: 20px;"><i class="fa fa-linkedin"></i></a>
-                <a href="https://github.com/shani1998" style="color: #ccc; margin: 0 10px; font-size: 20px;"><i class="fa fa-github"></i></a>
-                <a href="mailto:shani.pathak98@gmail.com" style="color: #ccc; margin: 0 10px; font-size: 20px;"><i class="fa fa-envelope"></i></a>
-            </div>
-         </nav>
-      </aside>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Shani Pathak, back to top">
+        <svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" class="mark-bg"/>
+          <rect x="14.5" y="5" width="3" height="7.5" rx="1" class="mark-wall"/>
+          <rect x="14.5" y="19.5" width="3" height="7.5" rx="1" class="mark-wall"/>
+          <rect x="6" y="14" width="20" height="4" rx="2" class="mark-tunnel"/>
+          <circle cx="8.5" cy="16" r="2.6" class="mark-dot"/>
+        </svg>
+        <span>Shani Pathak</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what-i-do">What I do</a></li>
+          <li><a href="#path">Career path</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#open-source">Open source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch colour theme" hidden>
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
 
-      <!--- Github ribbon ----------->
-      <a href="https://github.com/shani1998" class="github-corner" aria-label="View source on GitHub">
-         <svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true">
-            <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
-            <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path>
-            <path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path>
-         </svg>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="who">
+            <img class="portrait" src="static/images/portrait.jpg" width="380" height="440" alt="Portrait of Shani Pathak">
+            <p class="who-text"><strong>Shani Pathak</strong><span>Senior Software Engineer · Bengaluru</span></p>
+          </div>
+          <h1 id="hero-title">I build the <em>secure path</em> between AI, cloud and private networks.</h1>
+          <p class="lede">Cloud services and AI agents can't just call into a company's own network, and they shouldn't have to. At UiPath I built the client for Relay: the connection starts from the inside, so nothing is opened to the internet, and agents can still reach private databases, SAP, MCP servers and self-hosted models.</p>
+          <p class="cta">
+            <a class="btn btn-primary" href="#work">See selected work</a>
+            <a class="btn btn-ghost" href="mailto:shani.pathak98@gmail.com">Email me</a>
+          </p>
+        </div>
 
-      <style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
-      <!----- main page--------->
-      <div id="colorlib-main">
-         <!-------------------Intro--------------->
-         <section class="colorlib-about" data-section="about">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-                        <div class="col-md-12" style="margin-bottom: -30px">
-                           <p style="margin-top: 20px;">Hi! I'm Shani — I build cloud platforms that scale. Currently helping enterprises manage IP addresses across AWS, Azure, and GCP at Infoblox.</p>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
+        <figure class="hero-art">
+          <svg viewBox="0 0 560 622" role="img" aria-labelledby="art-title art-desc" class="tunnel-art">
+            <title id="art-title">An outbound tunnel from a private network to the cloud</title>
+            <desc id="art-desc">Cloud services, AI agents and AI services sit at the top. A firewall in the middle blocks inbound connections. A Relay client inside the private network opens a tunnel outward through the firewall, over WebSocket on port 443. Requests and replies travel both ways through it to databases, SAP, an MCP server and a self-hosted LLM.</desc>
 
-         <!---------------About me---------------------->
-         <section id="about" class="colorlib-about" data-section="about">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;margin-bottom:24px;">
-                        <div class="col-md-12">
-                           <div class="about-desc">
-                              <h2>About Me</h2>
-                              <hr>
-                              <p>I've spent 6+ years making cloud infrastructure work better — from automating how companies manage their IP addresses across multiple clouds, to building the backend services and Kubernetes tooling that keep things running smoothly.</p>
-                              <p style="margin-top:10px;">Lately I've been exploring how AI can make infrastructure smarter. I built an AI assistant that lets teams manage DNS and DHCP using plain English — it won our company hackathon in 2025.</p>
-                              <p style="margin-top:10px;color:#555;">
-                                 <strong>I work with:</strong> Go, Kubernetes, AWS/Azure/GCP, event-driven systems, and a healthy curiosity for what's next.
-                              </p>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="row" style="margin-top: 16px; margin-bottom: 40px;">
-                        <div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-                           <a href="templates/cloud.html">
-                              <div class="services color-1">
-                                 <span class="icon2"><i class="fa fa-cloud"></i></span>
-                                 <h3>Cloud<br> Development</h3>
-                              </div>
-                           </a>
-                        </div>
-                        <div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-                           <a href="templates/ml.html" >
-                              <div class="services color-2">
-                                 <span class="icon2"><i class="fa fa-magic"></i></span>
-                                 <h3>Agentic AI & ML</h3>
-                              </div>
-                           </a>
-                        </div>
-                        <div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-                           <a href="https://www.stopstalk.com/user/profile/skp_pthk" >
-                              <div class="services color-3">
-                                 <span class="icon2"><i class="fa fa-desktop"></i></span>
-                                 <h3>Programming<br> Profile</h3>
-                              </div>
-                           </a>
-                        </div>
-                        <div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-                           <a href="https://github.com/shani1998" target="_blank" rel="noopener">
-                              <div class="services color-4">
-                                 <span class="icon2"><i class="fa fa-github"></i></span>
-                                 <h3>GitHub Projects</h3>
-                              </div>
-                           </a>
-                        </div>
-                        <div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-                           <a href="templates/webdev.html">
-                              <div class="services color-5">
-                                 <span class="icon2"><i class="fa fa-code"></i></span>
-                                 <h3>Web<br> Designing</h3>
-                              </div>
-                           </a>
-                        </div>
-                        
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
+            <!-- Zones -->
+            <rect x="8" y="8" width="544" height="228" rx="18" class="z-cloud"/>
+            <text x="28" y="36" class="zone-label">CLOUD</text>
+            <rect x="8" y="288" width="544" height="326" rx="18" class="z-private"/>
+            <text x="28" y="314" class="zone-label zone-label-private">PRIVATE NETWORK</text>
 
-         <!------Skills---------------->
-         <section id="skills" class="colorlib-skills" data-section="skills">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;">
-                     <h2>Skills</h2><hr>
-                  </div>
-               </div>
+            <!-- Cloud chips -->
+            <rect x="28" y="52" width="160" height="44" rx="10" class="chip"/>
+            <text x="108" y="80" class="t-chip">Automation</text>
+            <rect x="200" y="52" width="160" height="44" rx="10" class="chip chip-hot"/>
+            <text x="280" y="80" class="t-chip">AI agents</text>
+            <rect x="372" y="52" width="160" height="44" rx="10" class="chip"/>
+            <text x="452" y="80" class="t-chip">AI services</text>
 
-               <style>
-                  .skill-category { margin-bottom: 24px; }
-                  .skill-category h4 { 
-                     font-size: 15px; 
-                     font-weight: 700; 
-                     color: #2C3E50; 
-                     margin-bottom: 14px; 
-                     letter-spacing: 0.5px;
-                  }
-                  .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; }
-                  .skill-tag {
-                     background: #3498db;
-                     color: #fff;
-                     padding: 8px 16px;
-                     border-radius: 20px;
-                     font-size: 14px;
-                     font-weight: 500;
-                     transition: transform 0.2s, box-shadow 0.2s;
-                  }
-                  .skill-tag:hover {
-                     transform: translateY(-2px);
-                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-                  }
-                  .skill-tag.primary { background: #2C3E50; }
-                  .skill-tag.platform { background: #1abc9c; }
-                  .skill-tag.cloud { background: #9b59b6; }
-                  .skill-tag.data { background: #e67e22; }
-                  .skill-tag.db { background: #27ae60; }
-                  .skill-tag.tools { background: #7f8c8d; }
-               </style>
+            <!-- Chips to Relay -->
+            <path d="M108 96 V116 C108 140 240 120 240 150" class="wire"/>
+            <path d="M280 96 V150" class="wire wire-hot"/>
+            <path d="M452 96 V116 C452 140 320 120 320 150" class="wire"/>
 
-               <div class="row animate-box" data-animate-effect="fadeInLeft">
-                  <div class="col-md-12">
-                     
-                     <div class="skill-category">
-                        <h4>🚀 Languages & Frameworks</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag primary">Go (Golang)</span>
-                           <span class="skill-tag primary">Python</span>
-                           <span class="skill-tag primary">gRPC</span>
-                           <span class="skill-tag primary">REST APIs</span>
-                           <span class="skill-tag primary">Microservices</span>
-                        </div>
-                     </div>
+            <!-- Blocked direct inbound -->
+            <path d="M52 96 V212" class="blocked"/>
+            <path d="M46 218 L58 230 M58 218 L46 230" class="blocked-x"/>
+            <path d="M508 96 V212" class="blocked"/>
+            <path d="M502 218 L514 230 M514 218 L502 230" class="blocked-x"/>
 
-                     <div class="skill-category">
-                        <h4>☸️ Kubernetes & Platform</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag platform">Kubernetes</span>
-                           <span class="skill-tag platform">K3s / Edge</span>
-                           <span class="skill-tag platform">Helm</span>
-                           <span class="skill-tag platform">K8s Operators</span>
-                           <span class="skill-tag platform">Linkerd</span>
-                           <span class="skill-tag platform">Docker</span>
-                        </div>
-                     </div>
+            <!-- Relay hub -->
+            <rect x="200" y="150" width="160" height="44" rx="10" class="hub"/>
+            <text x="280" y="178" class="t-hub">Relay</text>
 
-                     <div class="skill-category">
-                        <h4>☁️ Cloud & Networking</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag cloud">AWS</span>
-                           <span class="skill-tag cloud">GCP</span>
-                           <span class="skill-tag cloud">Azure</span>
-                           <span class="skill-tag cloud">DNS / DHCP / IPAM</span>
-                           <span class="skill-tag cloud">VPC / Networking</span>
-                        </div>
-                     </div>
+            <!-- Firewall -->
+            <rect x="8" y="244" width="246" height="36" rx="6" class="wall"/>
+            <rect x="306" y="244" width="246" height="36" rx="6" class="wall"/>
+            <text x="24" y="268" class="t-wall">FIREWALL</text>
+            <text x="536" y="268" class="t-wall" text-anchor="end">NO INBOUND PORTS</text>
 
-                     <div class="skill-category">
-                        <h4>�️ Databases</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag db">PostgreSQL</span>
-                           <span class="skill-tag db">MySQL</span>
-                           <span class="skill-tag db">Redis</span>
-                           <span class="skill-tag db">MongoDB</span>
-                        </div>
-                     </div>
+            <!-- Tunnel -->
+            <rect x="260" y="194" width="40" height="140" class="tube"/>
+            <path d="M272 200 V328" class="lane"/>
+            <path d="M288 200 V328" class="lane"/>
+            <g class="packets" aria-hidden="true">
+              <rect class="pkt pkt-down p1" x="267" y="200" width="10" height="6" rx="1.5"/>
+              <rect class="pkt pkt-down p2" x="267" y="200" width="10" height="6" rx="1.5"/>
+              <rect class="pkt pkt-down p3" x="267" y="200" width="10" height="6" rx="1.5"/>
+              <rect class="pkt pkt-up u1" x="283" y="322" width="10" height="6" rx="1.5"/>
+              <rect class="pkt pkt-up u2" x="283" y="322" width="10" height="6" rx="1.5"/>
+              <rect class="pkt pkt-up u3" x="283" y="322" width="10" height="6" rx="1.5"/>
+            </g>
+            <text x="318" y="212" class="t-note t-strong">Outbound only</text>
+            <text x="318" y="230" class="t-note">wss · port 443</text>
+            <text x="318" y="318" class="t-note">Both ways</text>
 
-                     <div class="skill-category">
-                        <h4>📊 Observability & Messaging</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag data">Prometheus</span>
-                           <span class="skill-tag data">Grafana</span>
-                           <span class="skill-tag data">Loki</span>
-                           <span class="skill-tag data">Kafka</span>
-                           <span class="skill-tag data">RabbitMQ</span>
-                        </div>
-                     </div>
+            <!-- Relay client -->
+            <rect x="180" y="334" width="200" height="44" rx="10" class="client"/>
+            <text x="280" y="362" class="t-client">Relay client</text>
+            <text x="156" y="361" class="t-note" text-anchor="end">Dials out</text>
+            <path d="M162 356 H176 M171 351 L176 356 L171 361" class="dial"/>
 
-                     <div class="skill-category">
-                        <h4>🛠️ Tools & Practices</h4>
-                        <div class="skill-tags">
-                           <span class="skill-tag tools">Git</span>
-                           <span class="skill-tag tools">Linux</span>
-                           <span class="skill-tag tools">CI/CD</span>
-                           <span class="skill-tag tools">Agile / Scrum</span>
-                        </div>
-                     </div>
+            <!-- Wires to resources -->
+            <path d="M280 378 V400" class="wire"/>
+            <path d="M82 400 H478" class="wire"/>
+            <path d="M82 400 V428" class="wire"/>
+            <path d="M214 400 V428" class="wire"/>
+            <path d="M346 400 V428" class="wire wire-hot"/>
+            <path d="M478 400 V428" class="wire"/>
 
-                  </div>
-               </div>
+            <!-- Resources -->
+            <g class="res">
+              <rect x="22" y="428" width="120" height="108" rx="10" class="box"/>
+              <g class="ico" transform="translate(82 458)">
+                <ellipse cx="0" cy="-14" rx="16" ry="6"/><path d="M-16 -14 V14 A16 6 0 0 0 16 14 V-14"/><path d="M-16 0 A16 6 0 0 0 16 0"/>
+              </g>
+              <text x="82" y="508" class="t-res">Databases</text>
+            </g>
+            <g class="res">
+              <rect x="154" y="428" width="120" height="108" rx="10" class="box"/>
+              <g class="ico" transform="translate(214 458)">
+                <rect x="-18" y="-16" width="36" height="9" rx="2"/><rect x="-18" y="-3" width="24" height="9" rx="2"/><rect x="-18" y="10" width="31" height="9" rx="2"/>
+              </g>
+              <text x="214" y="508" class="t-res">SAP</text>
+            </g>
+            <g class="res">
+              <rect x="286" y="428" width="120" height="108" rx="10" class="box box-hot"/>
+              <g class="ico ico-hot" transform="translate(346 458)">
+                <rect x="-19" y="-18" width="38" height="16" rx="3"/><rect x="-19" y="2" width="38" height="16" rx="3"/>
+                <circle cx="-11" cy="-10" r="1.8" class="dotfill"/><circle cx="-11" cy="10" r="1.8" class="dotfill"/>
+              </g>
+              <text x="346" y="508" class="t-res">MCP server</text>
+            </g>
+            <g class="res">
+              <rect x="418" y="428" width="120" height="108" rx="10" class="box"/>
+              <g class="ico" transform="translate(478 458)">
+                <path d="M0 -15 L-15 12 M0 -15 L15 12 M-15 12 H15 M0 -15 V12 M-15 12 L0 12"/>
+                <circle cx="0" cy="-15" r="4.5" class="nodefill"/><circle cx="-15" cy="12" r="4.5" class="nodefill"/><circle cx="15" cy="12" r="4.5" class="nodefill"/><circle cx="0" cy="12" r="4.5" class="nodefill"/>
+              </g>
+              <text x="478" y="502" class="t-res">Self-hosted</text>
+              <text x="478" y="522" class="t-res">LLM</text>
+            </g>
 
-            </div>
-         </section>
-
-         
-
-         <!-------------Work Experience---------------------->
-         <section id="experience" class="colorlib-experience" data-section="experience">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;">
-                     <h2>Work Experience</h2>
-                     <hr>
-                  </div>
-               </div>
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="timeline-centered">
-                        <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon" style="padding:0; overflow:hidden; background:#fff; display:flex; align-items:center; justify-content:center;">
-                                 <img src="https://www.google.com/s2/favicons?domain=infoblox.com&sz=128" alt="Infoblox" style="width:70%; height:70%; object-fit:contain;">
-                              </div>
-                              <div class="timeline-label">
-                                 <h2><a href="#">Infoblox</a> <span>Feb 2021 - Present (5 years)</span></h2>
-                                 <p><strong>Senior Software Engineer</strong> · Bengaluru</p>
-                                 <p style="margin-top:8px; line-height:1.7;">Building cloud-native networking platforms at scale. I lead the multi-cloud IPAM product (AWS/Azure/GCP) and the <strong>k3s-based edge platform</strong> that powers thousands of on-prem appliances worldwide.</p>
-                                 <p style="margin-top:10px; line-height:1.7;"><strong>Highlights:</strong></p>
-                                 <ul style="line-height: 1.7; margin-top: 4px;">
-                                    <li><strong>Edge Platform:</strong> Managed k3s-based edge infrastructure — Kubernetes operators, lifecycle automation, certificate rotation, and orchestration for BloxOne appliances.</li>
-                                    <li><strong>Multi-Cloud IPAM:</strong> Shipped AWS VPC IPAM integration (with AWS engineering) and GCP internal range management.</li>
-                                    <li><strong>Observability:</strong> Built monitoring stack (Prometheus, Loki, Grafana) improving platform diagnostics and uptime.</li>
-                                    <li><strong>Hackathon 2025 Winner:</strong> Created "DDI Digital Agent" — an AI assistant for DNS/DHCP management via natural language.</li>
-                                 </ul>
-                              </div>
-                           </div>
-                        </article>
-                        <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon" style="padding:0; overflow:hidden; background:#fff; display:flex; align-items:center; justify-content:center;">
-                                 <img src="https://www.google.com/s2/favicons?domain=tatacommunications.com&sz=128" alt="Tata Communications" style="width:70%; height:70%; object-fit:contain;">
-                              </div>
-                              <div class="timeline-label">
-                                 <h2><a href="#">Tata Communications</a> <span>Jul 2019 - Feb 2021</span></h2>
-                                 <p><strong>Software Developer</strong> · Chennai</p>
-                                 <p style="margin-top:8px; line-height:1.7;">Built Kubernetes-native infrastructure services — from backup solutions to database platforms — gaining hands-on experience with production K8s clusters and cloud automation.</p>
-                                 <p style="margin-top:10px; line-height:1.7;"><strong>Highlights:</strong></p>
-                                 <ul style="line-height: 1.7; margin-top: 4px;">
-                                    <li><strong>Backup-as-a-Service:</strong> Built K8s backup platform using Velero and Rook-Ceph S3 for enterprise disaster recovery.</li>
-                                    <li><strong>Database PaaS:</strong> Managed MySQL/PostgreSQL services on Kubernetes with high availability.</li>
-                                    <li><strong>K8s Controllers:</strong> Wrote custom operators in Go for automated resource management.</li>
-                                    <li><strong>AWS:</strong> Worked across IAM, EC2, S3, EKS, VPC, RDS, and Lambda.</li>
-                                 </ul>
-                              </div>
-                           </div>
-                        </article>
-                        <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon" style="padding:0; overflow:hidden; background:#fff; display:flex; align-items:center; justify-content:center;">
-                                 <img src="https://www.google.com/s2/favicons?domain=tatacommunications.com&sz=128" alt="TCS" style="width:70%; height:70%; object-fit:contain;">
-                              </div>
-                              <div class="timeline-label">
-                                 <h2><a href="#">Tata Consultancy Services</a> <span>Apr 2019 - Jun 2019</span></h2>
-                                 <p><strong>Blockchain Intern</strong> · Trivandrum</p>
-                                 <p style="margin-top:8px; line-height:1.7;">Built Ethereum smart contracts (Solidity) with a Node.js/Angular stack — my first taste of decentralized apps.</p>
-                              </div>
-                           </div>
-                        </article>
-                        <article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon color-none">
-                              </div>
-                           </div>
-                        </article>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
-
-         <!----------------Education---------------->
-         <section id="education" class="colorlib-experience" data-section="education">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;">
-                     <h2>Education</h2>
-                     <hr>
-                  </div>
-               </div>
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="timeline-centered">
-                        <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon color-2">
-                                 <i class="fa fa-graduation-cap"></i>
-                              </div>
-                              <div class="timeline-label">
-                                 <h2><a href="#">Cochin University of Science and Technology</a> <span>Aug 2015 - Apr 2019</span></h2>
-                                 <p><strong>B.Tech, Information Technology</strong> — CGPA 9.19/10 (Rank 2)</p>
-                                 <p><strong>College Projects</strong></p>
-                                 <ul>
-                                    <li><strong>Cancer Detection (Kaggle)</strong> — Built an AI platform using patient medical records and gene data for accurate cancer detection. Tools: NumPy, Pandas, scikit-learn.</li>
-                                    <li><strong>Railway Reservation System</strong> — Responsive web app for ticket reservation and cancellation. Stack: HTML, CSS, Bootstrap, JavaScript, PHP, MySQL.</li>
-                                 </ul>
-                              </div>
-                           </div>
-                        </article>
-                        <article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-                           <div class="timeline-entry-inner">
-                              <div class="timeline-icon color-none"></div>
-                           </div>
-                        </article>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
-
-         <!--------Contact---------->
-         <section id="contact" class="colorlib-contact" data-section="contact">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;">
-                        <h2>Contact</h2>
-                        <hr>
-                        <p>If you'd like to get in touch for collaboration, opportunities, or just to say hi, email me at <strong><a href = "mailto:shani.pathak98@gmail.com">shani.pathak98@gmail.com</a></strong> or connect on <a href="https://www.linkedin.com/in/cloudnativeengineer1/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
-         
-         <!-- Certifications & Achievements -->
-         <section id="achievements" class="colorlib-about" data-section="achievements">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft" style="background-color:#ECF5FF;">
-                     <h2>Certifications & Achievements</h2>
-                     <hr>
-                  </div>
-               </div>
-               <div class="row">
-                  <div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-                     <ul style="line-height: 1.9;">
-                        <li>Consistently recognized at Infoblox for on-time delivery and effective cross-team collaboration.</li>
-                        <li>Infoblox Hackathon 2025 Winner — built an agentic AI “DDI Digital Agent” using MCP (host/servers) to automate DDI tasks via natural language; prior hackathons: Honorable Mention.</li>
-                        <li>Excellence Award from CEO at Tata Communications.</li>
-                        <li>Consistently in top performers at college; scholarships and awards.</li>
-                        <li>NPTEL: Data Structures and Algorithms using Python (80%).</li>
-                        <li>Qualified NASSCOM Hacker Test for South Regional Skills India 2018 (Web Developer).</li>
-                     </ul>
-                  </div>
-               </div>
-            </div>
-         </section>
-
-
-         <!------------Footer------------->
-         <section class="colorlib-footer" data-section="footer">
-            <div class="colorlib-narrow-content">
-               <div class="row">
-                  <div class="col-md-12">
-                     <div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-                        <div class="hire">
-                           <div align=center>
-                              <link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet">
-                              <a class="bmc-button" target="_blank" ><img src="https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/BMC-btn-logo.svg" alt="Let's Connect"><span style="margin-left:5px">Let's Connect</span></a>
-                              <br><br>
-                              <p style="font-size: 30px; margin-bottom: 0px;">
-                                 <a href="https://www.linkedin.com/in/cloudnativeengineer1/" style="color: black;" class="fa fa-linkedin"></a> &nbsp;&nbsp;&nbsp;&nbsp;
-                                 <a href="https://twitter.com/ShaniPathak98" style="color: black;" class="fa fa-twitter"></a> &nbsp;&nbsp;&nbsp;&nbsp;
-                                 <a href="https://stackoverflow.com/users/8790656/shani-pathak" style="color: black;" class="fa fa-stack-overflow"></a> &nbsp;&nbsp;&nbsp;&nbsp;
-                                 <a href="https://github.com/shani1998" style="color: black;" class="fa fa-github"></a>
-                              </p>
-                           </div>
-                           <p style="text-align: center; margin-bottom: -20px;"><strong>&copy; No Copyrights, feel free to use this template.</strong></p>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
+            <text x="280" y="580" class="t-foot">Nothing here faces the internet</text>
+          </svg>
+          <figcaption>
+            <ol class="steps">
+              <li>The Relay client inside the network dials out over WebSocket on port 443.</li>
+              <li>Requests from cloud services and AI agents come back down that same connection.</li>
+              <li>They reach databases, SAP, MCP servers and self-hosted models. No inbound port is opened.</li>
+            </ol>
+          </figcaption>
+        </figure>
       </div>
-      <!-- end:colorlib-main -->
-   </div>
-   <!-- end:container-wrap -->
-</div>
-<!-- end:colorlib-page -->
 
-<!-- jQuery -->
-<script src="static/js/jquery.min.js"></script>
-<!-- jQuery Easing -->
-<script src="static/js/jquery.easing.1.3.js"></script>
-<!-- Bootstrap -->
-<script src="static/js/bootstrap.min.js"></script>
-<!-- Waypoints -->
-<script src="static/js/jquery.waypoints.min.js"></script>
-<!-- Flexslider -->
-<script src="static/js/jquery.flexslider-min.js"></script>
-<!-- Counters -->
-<script src="static/js/jquery.countTo.js"></script>
-<!-- MAIN JS -->
-<script src="static/js/main.js"></script>
+      <div class="wrap">
+        <dl class="proof">
+          <div><dt>7+ years</dt><dd>Go, Kubernetes, networking</dd></div>
+          <div><dt>Relay, generally available</dt><dd>I built the client from the ground up</dd></div>
+          <div><dt>MVP of the Quarter, 2026</dt><dd>UiPath</dd></div>
+          <div><dt>5 merged PRs</dt><dd>FRP (110k+ stars) and CloudQuery</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WHAT I DO -->
+    <section class="section" id="what-i-do" aria-labelledby="do-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">What I do</p>
+          <h2 id="do-title">Three things I'm good at</h2>
+        </header>
+        <div class="do-grid">
+          <article class="do reveal">
+            <p class="idx">01</p>
+            <h3>Secure access for AI and cloud</h3>
+            <p>Outbound-only tunnels so cloud automation and AI agents can reach private data, MCP servers and self-hosted models, without a VPN or open inbound ports. Hardened supply chain: minimal base images, signed containers, CI scanning.</p>
+            <a class="more" href="#relay">The Relay client</a>
+          </article>
+          <article class="do reveal">
+            <p class="idx">02</p>
+            <h3>Kubernetes and platform engineering</h3>
+            <p>Operators in Go with client-go and Kubebuilder, a k3s edge platform behind thousands of on-premises appliances, and backup and highly available databases on Kubernetes.</p>
+            <a class="more" href="#edge">Multi-cloud IPAM and k3s edge</a>
+          </article>
+          <article class="do reveal">
+            <p class="idx">03</p>
+            <h3>Multi-cloud and event-driven services</h3>
+            <p>IP address management across AWS, Azure and GCP, and Go microservices on gRPC, Kafka, Pulsar and Dapr. I also co-built an AI assistant that runs DNS, DHCP and IPAM from plain language, using MCP.</p>
+            <a class="more" href="#ddi-agent">DDI Digital Agent</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER PATH -->
+    <section class="section section-alt" id="path" aria-labelledby="path-title">
+      <div class="wrap path-grid">
+        <header class="sec-head sticky reveal">
+          <p class="kicker">Career path</p>
+          <h2 id="path-title">Seven years, five hops</h2>
+          <p>Read it like a traceroute: each role is a hop, oldest first. The last hop is where I am now, and the destination is what I'm working towards.</p>
+        </header>
+
+        <ol class="hops">
+          <li class="hop reveal">
+            <p class="hop-n" aria-hidden="true">01</p>
+            <div class="hop-body">
+              <p class="when">2015 – 2019</p>
+              <h3>B.Tech, Information Technology</h3>
+              <p class="org">Cochin University of Science and Technology</p>
+              <p>CGPA 9.19/10, rank 2.</p>
+            </div>
+          </li>
+          <li class="hop reveal">
+            <p class="hop-n" aria-hidden="true">02</p>
+            <div class="hop-body">
+              <p class="when">Apr – Jun 2019</p>
+              <h3>Blockchain Developer Intern</h3>
+              <p class="org">Tata Consultancy Services · Trivandrum</p>
+            </div>
+          </li>
+          <li class="hop reveal">
+            <p class="hop-n" aria-hidden="true">03</p>
+            <div class="hop-body">
+              <p class="when">Jul 2019 – Feb 2021</p>
+              <h3>Software Developer</h3>
+              <p class="org">Tata Communications · Chennai</p>
+              <ul>
+                <li>Kubernetes Backup-as-a-Service with Velero and Rook-Ceph.</li>
+                <li>Highly available databases on Kubernetes, and Go operators.</li>
+                <li>Excellence Award from the CEO.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="hop reveal">
+            <p class="hop-n" aria-hidden="true">04</p>
+            <div class="hop-body">
+              <p class="when">Feb 2021 – Jan 2026</p>
+              <h3>Senior Software Engineer</h3>
+              <p class="org">Infoblox</p>
+              <ul>
+                <li>Led multi-cloud IP address management across AWS, Azure and GCP.</li>
+                <li>Kubernetes operators for a k3s edge platform behind thousands of on-premises appliances.</li>
+                <li>Event-driven Go services with gRPC, Kafka, Pulsar and Dapr.</li>
+                <li>Co-built DDI Digital Agent, the Hackathon 2025 winning team's entry.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="hop hop-now reveal">
+            <p class="hop-n" aria-hidden="true">05</p>
+            <div class="hop-body">
+              <p class="when">Jan 2026 – present <span class="now">Current hop</span></p>
+              <h3>Senior Software Engineer</h3>
+              <p class="org">UiPath</p>
+              <ul>
+                <li>Built the Relay client in Go from the ground up. Relay is generally available.</li>
+                <li>Helped bring private SAP, SQL Server, PostgreSQL, Snowflake and Databricks connections, and AI agent access to MCP servers and self-hosted LLMs, to Relay.</li>
+                <li>MVP of the Quarter, 2026.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="hop hop-dest reveal">
+            <p class="hop-n" aria-hidden="true">&#8594;</p>
+            <div class="hop-body">
+              <p class="when">Destination</p>
+              <h3>Secure access for AI agents and LLMs into private enterprise networks</h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Selected work</p>
+          <h2 id="work-title">Three things I shipped</h2>
+        </header>
+
+        <article class="case case-lead reveal" id="relay" aria-labelledby="relay-title">
+          <div class="case-main">
+            <p class="tag">UiPath · 2026</p>
+            <h3 id="relay-title">UiPath Relay</h3>
+            <p class="case-lede">Cloud automation and AI services reach on-premises systems without a VPN or inbound firewall ports. I built the client, and helped take Relay to general availability with the team.</p>
+            <p class="links">
+              <a href="https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/using-relay" target="_blank" rel="noopener">Relay documentation</a>
+              <a href="https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/mcp-use-cases-and-flows" target="_blank" rel="noopener">AI agents and MCP servers</a>
+            </p>
+          </div>
+          <ul class="case-points">
+            <li><strong>Tunnel.</strong> Opened from the inside over secure WebSocket on port 443.</li>
+            <li><strong>AI.</strong> Agents reach private MCP servers and self-hosted LLM endpoints through it.</li>
+            <li><strong>Data.</strong> Client-side support for private SAP, SQL Server, PostgreSQL, Snowflake and Databricks, built with a partner team.</li>
+            <li><strong>Runs on</strong> Linux, Windows and in containers.</li>
+            <li><strong>Supply chain.</strong> Minimal base images, signed containers, vulnerability scanning in CI.</li>
+          </ul>
+        </article>
+
+        <div class="case-pair">
+          <article class="case reveal" id="edge" aria-labelledby="edge-title">
+            <p class="tag">Infoblox · 2021 – 2026</p>
+            <h3 id="edge-title">Multi-cloud IPAM and k3s edge</h3>
+            <ul class="case-points">
+              <li>Led IP address management across AWS, Azure and GCP.</li>
+              <li>AWS VPC IPAM integration, built with AWS engineering teams, and GCP internal ranges.</li>
+              <li>Kubernetes operators (client-go, Kubebuilder) for a k3s edge platform behind thousands of on-premises appliances.</li>
+              <li>Event-driven Go services on gRPC, Kafka, Pulsar and Dapr.</li>
+            </ul>
+          </article>
+          <article class="case reveal" id="ddi-agent" aria-labelledby="ddi-title">
+            <p class="tag">Infoblox · Hackathon 2025 winners</p>
+            <h3 id="ddi-title">DDI Digital Agent</h3>
+            <p class="case-lede">An agentic AI assistant that manages DNS, DHCP and IPAM in natural language, using MCP. I co-built it with a team, and our entry won the company hackathon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN SOURCE -->
+    <section class="section section-alt" id="open-source" aria-labelledby="oss-title">
+      <div class="wrap oss-grid">
+        <header class="sec-head reveal">
+          <p class="kicker">Open source</p>
+          <h2 id="oss-title">Merged upstream</h2>
+          <p>FRP is a reverse proxy for reaching services behind NAT and firewalls, so the work lines up with tunnelling. CloudQuery is where the cloud networking side shows up.</p>
+        </header>
+        <ul class="oss reveal">
+          <li><span class="proj">FRP <small>110k+ stars</small></span><a href="https://github.com/fatedier/frp/pull/5175" target="_blank" rel="noopener">OIDC token caching</a><span class="state">Merged</span></li>
+          <li><span class="proj">FRP</span><a href="https://github.com/fatedier/frp/pull/5363" target="_blank" rel="noopener">WebSocket binary frames</a><span class="state">Merged</span></li>
+          <li><span class="proj">fatedier/golib</span><a href="https://github.com/fatedier/golib/pull/33" target="_blank" rel="noopener">HTTPS proxy support</a><span class="state">Merged</span></li>
+          <li><span class="proj">CloudQuery</span><a href="https://github.com/cloudquery/cloudquery/pull/14925" target="_blank" rel="noopener">GCP network connectivity tables</a><span class="state">Merged</span></li>
+          <li><span class="proj">CloudQuery</span><a href="https://github.com/cloudquery/cloudquery/pull/13957" target="_blank" rel="noopener">GCP compute routes</a><span class="state">Merged</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">Skills</p>
+          <h2 id="skills-title">Tools I reach for</h2>
+        </header>
+        <dl class="skills reveal">
+          <div><dt>Languages and protocols</dt><dd>Go, Python, C#, gRPC, WebSocket, OIDC, MCP</dd></div>
+          <div><dt>Kubernetes</dt><dd>Operators with client-go and Kubebuilder, Helm, Istio/Envoy, k3s, Velero, Rook-Ceph</dd></div>
+          <div><dt>Cloud and networking</dt><dd>AWS, Azure, GCP, VPC and IPAM, DNS and DHCP, tunnelling</dd></div>
+          <div><dt>Messaging and observability</dt><dd>Kafka, Pulsar, Dapr, Prometheus, Grafana, Loki</dd></div>
+          <div><dt>Private data access</dt><dd>SAP, SQL Server, PostgreSQL, Snowflake, Databricks, self-hosted LLMs</dd></div>
+          <div><dt>Supply chain</dt><dd>Minimal base images, signed containers, CI vulnerability scanning</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap reveal"><div class="contact-inner">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Say hello</h2>
+          <p>Happy to talk about secure access for AI agents, Kubernetes platforms and multi-cloud networking. Email is quickest.</p>
+        </div>
+        <ul class="contact-links">
+          <li><a class="big" href="mailto:shani.pathak98@gmail.com">shani.pathak98@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/shani-pathak-1b01b6127/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/shani1998" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>Shani Pathak · Bengaluru, India</p>
+      <p>Off the clock: cricket, badminton, gym.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/site.js" defer></script>
 </body>
 </html>
